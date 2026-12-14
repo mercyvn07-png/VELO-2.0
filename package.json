@@ -1,0 +1,14 @@
+{
+  "name": "velo-security-platform",
+  "version": "2.0.0",
+  "private": true,
+  "description": "VELO — Women's Safety & Digital Security Platform (Biometric SOS, Encrypted Mesh, Anti-Doxxing, AI Harassment Filtering)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend run test",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck",
+    "seed": "npm --prefix backend run seed"
+  }
+}
